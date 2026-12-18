@@ -66,7 +66,11 @@ EasyEDA Source Files
 
 File| Download
 PCB Design| "Download PCB JSON" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/source/PCB_PCB_Arduino-shield1_2026-11-21.json?download=1)
+
+
 Schematic| "Download Schematic JSON" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/source/SCH_Arduino-shield1_2026-11-21.json?download=1)
+
+
 
 These files contain the PCB and schematic design sources.
 
@@ -76,8 +80,14 @@ The "manufacturin/" folder contains files intended to support PCB fabrication an
 
 File| Download
 Bill of Materials (BOM)| "Download BOM.csv" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/BOM.csv?download=1)
+
+
 Gerber ZIP| "Download Gerber Files" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/Gerber_Arduino-shield1_PCB_Arduino-shield1_2026-11-21.zip?download=1)
+
+
 Pick and Place| "Download Pick and Place CSV" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/PickAndPlace_PCB_Arduino-shield1_2026-11-21.csv?download=1)
+
+
 
 Before ordering a PCB, verify the Gerber layers, board dimensions, component footprints, BOM, and Pick-and-Place data with your fabrication or assembly service.
 
