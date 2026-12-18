@@ -76,16 +76,17 @@ These files contain the PCB and schematic design sources.
 
 Manufacturing Files
 
-The "manufacturin/" folder contains files intended to support PCB fabrication and component assembly.
 
-File| Download
-Bill of Materials (BOM)| "Download BOM.csv" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/BOM.csv?download=1)
+         The "manufacturin/" folder contains files intended to support PCB fabrication and component assembly.
 
-
-Gerber ZIP| "Download Gerber Files" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/Gerber_Arduino-shield1_PCB_Arduino-shield1_2026-11-21.zip?download=1)
+     File| Download
+     Bill of Materials (BOM)| "Download BOM.csv" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/BOM.csv?download=1)
 
 
-Pick and Place| "Download Pick and Place CSV" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/PickAndPlace_PCB_Arduino-shield1_2026-11-21.csv?download=1)
+      Gerber ZIP| "Download Gerber Files" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/Gerber_Arduino-shield1_PCB_Arduino-          shield1_2026-11-21.zip?download=1)
+
+
+         Pick and Place| "Download Pick and Place CSV" (https://github.com/lokeshkuldeep100-web/Ardunio_shield/raw/refs/heads/main/manufacturin/PickAndPlace_PCB_Arduino-shield1_2026-11-21.csv?download=1)
 
 
 
