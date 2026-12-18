@@ -74,6 +74,8 @@ Schematic| "Download Schematic JSON" (https://github.com/lokeshkuldeep100-web/Ar
 
 These files contain the PCB and schematic design sources.
 
+
+
 Manufacturing Files
 
 
@@ -90,7 +92,10 @@ The "manufacturin/" folder contains files intended to support PCB fabrication an
 
 
 
+
 Before ordering a PCB, verify the Gerber layers, board dimensions, component footprints, BOM, and Pick-and-Place data with your fabrication or assembly service.
+
+
 
 How to Open the Project
 
