@@ -23,24 +23,23 @@ Features
 - Organized PCB layout
 - Easy component connections
 
-PCB Design
 
-The PCB was designed using EasyEDA. The repository includes the schematic, PCB layout, and manufacturing-related files.
+--->PCB schematic
 
-PCB Schematic
+![ardunio_shield Layout](images/Schematic_Arduino-shield1_2026-11-21.png)
 
-The schematic includes the power selection circuit, power LED, temperature sensor, user LED, MOSFET header, servo connections, and other connection headers.
+--->3D PCB View
 
-3D PCB View
+![ardunio_shield Layout](images/shield3.png)
 
-A three-dimensional view of the Arduino Shield PCB, showing component placement, connectors, labels, and board layout.
 
-PCB Layout
+--->PCB Layout
 
-The PCB layout shows the component placement and routing of the board.
+![ardunio_shield Layout](images/shield1.png)
 
-Project images: "Open the images folder" (images/)
+--->Schematic
 
+The schematic was designed in EasyEDA. It includes the power selection circuit, power LED, servo connections, MOSFET header, and other required connections.
 Components Used
 
 The design includes the following component categories:
