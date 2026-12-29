@@ -123,10 +123,6 @@ The following videos show the Arduino Shield PCB project:
 - "PCB Video 1" (https://cdn.hackclub.com/01a1fcd9-e60a-7501-a478-a6cb9d67ea8b/ardu.mp4)
 - "PCB Video 2" (https://cdn.hackclub.com/01a1fcd9-e209-7cf5-a707-9c71e9b17a6a/ardui.mp4)
 
-Repository
-
-"Arduino Shield PCB – GitHub Repository" (https://github.com/lokeshkuldeep100-web/Ardunio_shield)
-
 ---
 
 Note: Please verify the source files and manufacturing outputs in EasyEDA and with your fabrication service before manufacturing. This README documents the files present in the repository; it does not claim that the design has been independently tested or manufactured.
