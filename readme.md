@@ -1,8 +1,8 @@
-Arduino Shield PCB
+## Arduino Shield PCB
 
 A custom Arduino Shield PCB designed using EasyEDA to make hardware connections easier and provide convenient access to power, servo, MOSFET, digital, and analog connections.
 
-About the Project
+## About the Project
 
 The Arduino Shield is an add-on PCB designed to simplify connections with an Arduino board.
 
@@ -10,7 +10,7 @@ The board provides organized connection points for external power, servo motors,
 
 The main goal of this project is to make hardware prototyping easier by bringing commonly used connections together on a single PCB.
 
-Features
+## Features
 
 - External power input
 - Power selection circuit
@@ -24,20 +24,20 @@ Features
 - Easy component connections
 
 
---->PCB schematic
+## PCB schematic
 
 ![ardunio_shield Layout](images/Schematic_Arduino-shield1_2026-11-21.png)
 
---->3D PCB View
+## 3D PCB View
 
 ![ardunio_shield Layout](images/shield3.png)
 
 
---->PCB Layout
+## PCB Layout
 
 ![ardunio_shield Layout](images/shield1.png)
 
---->Schematic
+## Schematic
 
 The schematic was designed in EasyEDA. It includes the power selection circuit, power LED, servo connections, MOSFET header, and other required connections.
 Components Used
@@ -52,7 +52,7 @@ The design includes the following component categories:
 - Power input connector
 - Other required electronic components
 
-Project Files
+## Project Files
 
 The repository contains the design source files and manufacturing outputs.
 
@@ -61,7 +61,7 @@ Folder| Contents
 "manufacturin/"| Gerber, BOM, and Pick-and-Place files
 "images/"| PCB design images
 
-EasyEDA Source Files
+## EasyEDA Source Files
 
 File| Download
 PCB Design| "Download PCB .epro2 files" [PCB Design File (.epro2)](https://github.com/lokeshkuldeep100-web/Ardunio_shield/blob/main/source/PCB_PCB_Arduino-shield1_2026-11-21%20%282%29.epro2)
@@ -77,7 +77,7 @@ These files contain the PCB and schematic design sources.
 
 
 
-Manufacturing Files
+## Manufacturing Files
 
 
 The "manufacturin/" folder contains files intended to support PCB fabrication and component assembly.
@@ -98,7 +98,7 @@ Before ordering a PCB, verify the Gerber layers, board dimensions, component foo
 
 
 
-How to Open the Project
+## How to Open the Project
 
 1. Open EasyEDA.
 2. Import the PCB or schematic JSON source file.
@@ -106,7 +106,7 @@ How to Open the Project
 4. View the schematic or PCB layout.
 5. Make changes if required.
 
-Manufacturing Process
+## Manufacturing Process
 
 1. Download the Gerber ZIP file from the "manufacturin/" folder.
 2. Upload the Gerber files to your preferred PCB fabrication service.
@@ -114,11 +114,11 @@ Manufacturing Process
 4. Check the BOM and Pick-and-Place files if assembly is required.
 5. Confirm all design and manufacturing details before placing an order.
 
-Tools Used
+## Tools Used
 
-- EasyEDA – Schematic and PCB design.
+- EasyEDA pro – Schematic and PCB design.
 
-PCB Demonstration Videos
+## PCB Demonstration Videos
 
 The following videos show the Arduino Shield PCB project:
 
